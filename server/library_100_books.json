@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 2,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 3,
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 4,
+    "title": "Computer Networks",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 5,
+    "title": "Database System Concepts",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 6,
+    "title": "Operating System Concepts",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 7,
+    "title": "Python Crash Course",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 8,
+    "title": "The Pragmatic Programmer",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 9,
+    "title": "Deep Learning",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 10,
+    "title": "Hands-On Machine Learning",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 11,
+    "title": "Engineering Mechanics",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 12,
+    "title": "Thermodynamics",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 13,
+    "title": "Fluid Mechanics",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 14,
+    "title": "Strength of Materials",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 15,
+    "title": "Structural Analysis",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 16,
+    "title": "Surveying",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 17,
+    "title": "Power System Engineering",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 18,
+    "title": "Electrical Machines",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 19,
+    "title": "Chemical Engineering Design",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 20,
+    "title": "Mining Engineering Analysis",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 21,
+    "title": "Calculus",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 22,
+    "title": "Linear Algebra",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 23,
+    "title": "Engineering Mathematics",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 24,
+    "title": "Physics for Scientists",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 25,
+    "title": "Organic Chemistry",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 26,
+    "title": "Principles of Management",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 27,
+    "title": "Business Statistics",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 28,
+    "title": "Financial Accounting",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 29,
+    "title": "Constitutional Law of India",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 30,
+    "title": "Jurisprudence",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 31,
+    "title": "Artificial Intelligence: A Modern Approach Vol. 2",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 32,
+    "title": "Clean Code Vol. 2",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 33,
+    "title": "Introduction to Algorithms Vol. 2",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 34,
+    "title": "Computer Networks Vol. 2",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 35,
+    "title": "Database System Concepts Vol. 2",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 36,
+    "title": "Operating System Concepts Vol. 2",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 37,
+    "title": "Python Crash Course Vol. 2",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 38,
+    "title": "The Pragmatic Programmer Vol. 2",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 39,
+    "title": "Deep Learning Vol. 2",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 40,
+    "title": "Hands-On Machine Learning Vol. 2",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 41,
+    "title": "Engineering Mechanics Vol. 2",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 42,
+    "title": "Thermodynamics Vol. 2",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 43,
+    "title": "Fluid Mechanics Vol. 2",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 44,
+    "title": "Strength of Materials Vol. 2",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 45,
+    "title": "Structural Analysis Vol. 2",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 46,
+    "title": "Surveying Vol. 2",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 47,
+    "title": "Power System Engineering Vol. 2",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 48,
+    "title": "Electrical Machines Vol. 2",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 49,
+    "title": "Chemical Engineering Design Vol. 2",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 50,
+    "title": "Mining Engineering Analysis Vol. 2",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 51,
+    "title": "Calculus Vol. 2",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 52,
+    "title": "Linear Algebra Vol. 2",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 53,
+    "title": "Engineering Mathematics Vol. 2",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 54,
+    "title": "Physics for Scientists Vol. 2",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 55,
+    "title": "Organic Chemistry Vol. 2",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 56,
+    "title": "Principles of Management Vol. 2",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 57,
+    "title": "Business Statistics Vol. 2",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 58,
+    "title": "Financial Accounting Vol. 2",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 59,
+    "title": "Constitutional Law of India Vol. 2",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 60,
+    "title": "Jurisprudence Vol. 2",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 61,
+    "title": "Artificial Intelligence: A Modern Approach Vol. 3",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 62,
+    "title": "Clean Code Vol. 3",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 63,
+    "title": "Introduction to Algorithms Vol. 3",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 64,
+    "title": "Computer Networks Vol. 3",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 65,
+    "title": "Database System Concepts Vol. 3",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 66,
+    "title": "Operating System Concepts Vol. 3",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 67,
+    "title": "Python Crash Course Vol. 3",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 68,
+    "title": "The Pragmatic Programmer Vol. 3",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 69,
+    "title": "Deep Learning Vol. 3",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 70,
+    "title": "Hands-On Machine Learning Vol. 3",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 71,
+    "title": "Engineering Mechanics Vol. 3",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 72,
+    "title": "Thermodynamics Vol. 3",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 73,
+    "title": "Fluid Mechanics Vol. 3",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 74,
+    "title": "Strength of Materials Vol. 3",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 75,
+    "title": "Structural Analysis Vol. 3",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 76,
+    "title": "Surveying Vol. 3",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 77,
+    "title": "Power System Engineering Vol. 3",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 78,
+    "title": "Electrical Machines Vol. 3",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 79,
+    "title": "Chemical Engineering Design Vol. 3",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 80,
+    "title": "Mining Engineering Analysis Vol. 3",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 81,
+    "title": "Calculus Vol. 3",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 82,
+    "title": "Linear Algebra Vol. 3",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 83,
+    "title": "Engineering Mathematics Vol. 3",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 84,
+    "title": "Physics for Scientists Vol. 3",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 85,
+    "title": "Organic Chemistry Vol. 3",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 86,
+    "title": "Principles of Management Vol. 3",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 87,
+    "title": "Business Statistics Vol. 3",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 88,
+    "title": "Financial Accounting Vol. 3",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 89,
+    "title": "Constitutional Law of India Vol. 3",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 90,
+    "title": "Jurisprudence Vol. 3",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 91,
+    "title": "Artificial Intelligence: A Modern Approach Vol. 4",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 92,
+    "title": "Clean Code Vol. 4",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 93,
+    "title": "Introduction to Algorithms Vol. 4",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 94,
+    "title": "Computer Networks Vol. 4",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 95,
+    "title": "Database System Concepts Vol. 4",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 96,
+    "title": "Operating System Concepts Vol. 4",
+    "author": "Stuart Russell & Peter Norvig",
+    "category": "Computer Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 97,
+    "title": "Python Crash Course Vol. 4",
+    "author": "Robert C. Martin",
+    "category": "Engineering",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Issued"
+  },
+  {
+    "id": 98,
+    "title": "The Pragmatic Programmer Vol. 4",
+    "author": "Thomas H. Cormen",
+    "category": "Science",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 99,
+    "title": "Deep Learning Vol. 4",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Management",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  },
+  {
+    "id": 100,
+    "title": "Hands-On Machine Learning Vol. 4",
+    "author": "Silberschatz",
+    "category": "Arts & Law",
+    "description": "A reference covering core concepts, examples and applications.",
+    "status": "Available"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "bus": "BUS-01",
+    "route": "Bhilwara City",
+    "morning_departure": "07:30 AM",
+    "evening_return": "04:15 PM",
+    "driver_demo": "Demo Driver 1"
+  },
+  {
+    "bus": "BUS-02",
+    "route": "Gangapur",
+    "morning_departure": "07:45 AM",
+    "evening_return": "04:15 PM",
+    "driver_demo": "Demo Driver 2"
+  },
+  {
+    "bus": "BUS-03",
+    "route": "Shahpura",
+    "morning_departure": "07:30 AM",
+    "evening_return": "04:15 PM",
+    "driver_demo": "Demo Driver 3"
+  },
+  {
+    "bus": "BUS-04",
+    "route": "Gulabpura",
+    "morning_departure": "07:45 AM",
+    "evening_return": "04:15 PM",
+    "driver_demo": "Demo Driver 4"
+  },
+  {
+    "bus": "BUS-05",
+    "route": "Mandal",
+    "morning_departure": "07:30 AM",
+    "evening_return": "04:15 PM",
+    "driver_demo": "Demo Driver 5"
+  },
+  {
+    "bus": "BUS-06",
+    "route": "Asind",
+    "morning_departure": "07:45 AM",
+    "evening_return": "04:15 PM",
+    "driver_demo": "Demo Driver 6"
+  },
+  {
+    "bus": "BUS-07",
+    "route": "Pur",
+    "morning_departure": "07:30 AM",
+    "evening_return": "04:15 PM",
+    "driver_demo": "Demo Driver 7"
+  },
+  {
+    "bus": "BUS-08",
+    "route": "Hamirgarh",
+    "morning_departure": "07:45 AM",
+    "evening_return": "04:15 PM",
+    "driver_demo": "Demo Driver 8"
+  },
+  {
+    "bus": "BUS-09",
+    "route": "Chittorgarh",
+    "morning_departure": "07:30 AM",
+    "evening_return": "04:15 PM",
+    "driver_demo": "Demo Driver 9"
+  },
+  {
+    "bus": "BUS-10",
+    "route": "Local Route",
+    "morning_departure": "07:45 AM",
+    "evening_return": "04:15 PM",
+    "driver_demo": "Demo Driver 10"
+  }
+]

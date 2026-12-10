@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Dr. Pallavi Purohit",
+    "department": "CSE",
+    "designation": "Professor",
+    "email_demo": "faculty1@sangam.demo",
+    "phone_demo": "+91-9000010000",
+    "status": "Absent"
+  },
+  {
+    "name": "Dr. Rajesh Sharma",
+    "department": "ME",
+    "designation": "Associate Professor",
+    "email_demo": "faculty2@sangam.demo",
+    "phone_demo": "+91-9000010001",
+    "status": "Present"
+  },
+  {
+    "name": "Prof. Amit Verma",
+    "department": "CE",
+    "designation": "Assistant Professor",
+    "email_demo": "faculty3@sangam.demo",
+    "phone_demo": "+91-9000010002",
+    "status": "Present"
+  },
+  {
+    "name": "Dr. Neha Jain",
+    "department": "EE",
+    "designation": "Professor",
+    "email_demo": "faculty4@sangam.demo",
+    "phone_demo": "+91-9000010003",
+    "status": "In Class"
+  },
+  {
+    "name": "Prof. Suresh Kumar",
+    "department": "MIN",
+    "designation": "Associate Professor",
+    "email_demo": "faculty5@sangam.demo",
+    "phone_demo": "+91-9000010004",
+    "status": "Present"
+  },
+  {
+    "name": "Dr. Kavita Singh",
+    "department": "AIML",
+    "designation": "Assistant Professor",
+    "email_demo": "faculty6@sangam.demo",
+    "phone_demo": "+91-9000010005",
+    "status": "Present"
+  },
+  {
+    "name": "Prof. Anil Mehta",
+    "department": "CHE",
+    "designation": "Professor",
+    "email_demo": "faculty7@sangam.demo",
+    "phone_demo": "+91-9000010006",
+    "status": "In Class"
+  },
+  {
+    "name": "Dr. Ritu Sharma",
+    "department": "ECE",
+    "designation": "Associate Professor",
+    "email_demo": "faculty8@sangam.demo",
+    "phone_demo": "+91-9000010007",
+    "status": "Absent"
+  },
+  {
+    "name": "Prof. Manish Joshi",
+    "department": "CSE",
+    "designation": "Assistant Professor",
+    "email_demo": "faculty9@sangam.demo",
+    "phone_demo": "+91-9000010008",
+    "status": "Present"
+  },
+  {
+    "name": "Dr. Seema Rathore",
+    "department": "ME",
+    "designation": "Professor",
+    "email_demo": "faculty10@sangam.demo",
+    "phone_demo": "+91-9000010009",
+    "status": "In Class"
+  },
+  {
+    "name": "Prof. Deepak Jain",
+    "department": "CE",
+    "designation": "Associate Professor",
+    "email_demo": "faculty11@sangam.demo",
+    "phone_demo": "+91-9000010010",
+    "status": "Present"
+  },
+  {
+    "name": "Dr. Pooja Meena",
+    "department": "EE",
+    "designation": "Assistant Professor",
+    "email_demo": "faculty12@sangam.demo",
+    "phone_demo": "+91-9000010011",
+    "status": "Present"
+  }
+]
